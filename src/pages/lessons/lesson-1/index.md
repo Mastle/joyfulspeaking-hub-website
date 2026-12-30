@@ -7,7 +7,7 @@ author: "Amirali Taqishah"
 tags: ["english teaching", "linguistics", "poetry", "education", "reflection"]
 ---
 
-# Lesson One: Part of Speech
+# Lesson One: Parts of Speech
 
 > Words are the building blocks of language. Understanding their roles is the key to mastering any language.
 

@@ -2,7 +2,7 @@
 layout: ../../../components/Layouts/BlogLessonLayout.astro
 title: First One From Japan
 date: 2026-11-24
-description: "How learning Japanese became the change I needed, not the intimidating goal I once feared"
+description: "It indeed is the first one from Japan. Truly excited to be finally here"
 author: "Amirali Taqishah"
 tags: ["english teaching", "linguistics", "poetry", "education", "reflection"]
 ---
